@@ -1,0 +1,31 @@
+{
+ "id": "w225",
+ "repo": "shokusojo",
+ "repository": "https://github.com/boku-kai/shokusojo",
+ "title": "蜀素帖",
+ "writer": "米芾",
+ "script": "行書",
+ "era": "北宋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E7%B1%B3%E8%8A%BE%E8%9C%80%E7%B4%A0%E5%B8%96_%E5%8D%B7.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/%E5%AE%8B%E7%B1%B3%E8%8A%BE%E8%9C%80%E7%B4%A0%E5%B8%96_%E5%8D%B7.png",
+   "width": 2831,
+   "height": 2119,
+   "license": "CC0",
+   "artist": "Mi Fu",
+   "credit": "Own work",
+   "description": "​宋米芾蜀素帖 卷",
+   "date": "1088"
+  }
+ ],
+ "books": []
+}
